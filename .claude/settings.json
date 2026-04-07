@@ -1,0 +1,31 @@
+{
+  "env": {
+    "CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS": "1",
+    "PYTHONDONTWRITEBYTECODE": "1"
+  },
+  "displayMode": "tmux",
+  "permissions": {
+    "allow": [
+      "Bash(python3:*)",
+      "Bash(pip:*)",
+      "Bash(pip3:*)",
+      "Bash(pytest:*)",
+      "Bash(git status:*)",
+      "Bash(git log:*)",
+      "Bash(git diff:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Write(research/*)",
+      "Write(backtests/*)",
+      "Write(risk/*)",
+      "Write(audit/*)",
+      "Write(orders/*)",
+      "Write(data/processed/*)",
+      "Write(compliance/*)"
+    ],
+    "deny": [
+      "Write(baseline/*)",
+      "Bash(rm -rf *)"
+    ]
+  }
+}

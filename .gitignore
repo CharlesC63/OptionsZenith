@@ -1,27 +1,15 @@
-# Secrets
-.claude/settings.local.json
-.env
-*.env
-
-# Large data files (managed separately)
-data/raw/**/*.parquet
-data/raw/**/*.csv
-
-# Python
 __pycache__/
 *.pyc
 *.pyo
 .venv/
 venv/
 *.egg-info/
-
-# OS
+.env
+.claude/settings.local.json
 .DS_Store
 *.swp
-
-# Jupyter
 .ipynb_checkpoints/
-
-# IDE
 .vscode/
 .idea/
+data/raw/
+data/processed/*.parquet
