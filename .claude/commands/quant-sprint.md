@@ -1,3 +1,7 @@
+---
+description: Run a full 6-agent OptionsZenith research sprint from hypothesis to risk clearance
+---
+
 # /quant-sprint — Full 6-Agent Research Sprint
 
 **Usage:** `/quant-sprint [research_direction]`

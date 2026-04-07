@@ -1,3 +1,7 @@
+---
+description: Parameter sensitivity analysis on the validated Squeeze + Stack signal
+---
+
 # /squeeze-evolve — Squeeze + Stack Parameter Evolution
 
 **Usage:** `/squeeze-evolve [parameter_to_evolve]`

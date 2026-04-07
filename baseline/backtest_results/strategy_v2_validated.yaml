@@ -1,0 +1,40 @@
+entry:
+  min_b3_score: 10
+  require_ema_stack: true
+  require_squeeze: false
+  require_regime_bull: false
+  require_ideal: false
+allowed_strategies:
+- bull_call_spreads
+- bull_put_spreads
+bull_call_spreads:
+  spread_width: 5
+  entry_dte_min: 14
+  entry_dte_max: 21
+  hold_days: 10
+  exit_at_hold_days: true
+  profit_target_pct: null
+  stop_loss_pct: 0.8
+bull_put_spreads:
+  spread_width: 5
+  entry_dte_min: 21
+  entry_dte_max: 30
+  hold_days_max: 45
+  exit_at_hold_days: false
+  profit_target_pct: 0.5
+  stop_loss_pct: 1.0
+disabled_strategies:
+- bear_put_spreads
+- bear_call_spreads
+- long_calls
+- long_puts
+- iron_condors
+- gamma_scalping
+- leaps_momentum
+- intraday_calls
+- intraday_puts
+scanner:
+  universe_file: data/backtest_universe.txt
+  scan_interval_minutes: 30
+  max_candidates_per_scan: 20
+  rank_by: b3_score

@@ -1,3 +1,7 @@
+---
+description: Focused 3-agent sprint targeting regime detection as conditional size modifiers
+---
+
 # /regime-hunt — Regime Detection Sprint
 
 **Usage:** `/regime-hunt [specific_regime_signal]`
