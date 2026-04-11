@@ -1,0 +1,232 @@
+# SPDR Universe — Ticker Source Reference
+# Sources: StockAnalysis.com (holdings as of ~March/April 2026)
+# Pre-provided: XLK (Technology), XLV (Health Care), SPY top 10, Mag 7
+#
+# Ticker  | Appears In
+# ------------------------------------------------------------
+# AAPL     | XLK, SPY (top 10), Mag7
+# ABBV     | XLV
+# ABT      | XLV
+# AEP      | XLU
+# AMAT     | XLK
+# AMD      | XLK
+# AMGN     | XLV
+# AMT      | XLRE
+# AMZN     | XLY, SPY (top 10), Mag7
+# APD      | XLB
+# AVGO     | XLK, SPY (top 10)
+# AXP      | XLF
+# BA       | XLI
+# BAC      | XLF
+# BKNG     | XLY
+# BRK.B    | XLF, SPY (top 10)
+# C        | XLF
+# CAT      | XLI
+# CBRE     | XLRE
+# CEG      | XLU
+# CL       | XLP
+# CMCSA    | XLC
+# COP      | XLE
+# COST     | XLP
+# CSCO     | XLK
+# CTVA     | XLB
+# CVX      | XLE
+# D        | XLU
+# DE       | XLI
+# DLR      | XLRE
+# DUK      | XLU
+# EA       | XLC
+# ECL      | XLB
+# EOG      | XLE
+# EQIX     | XLRE
+# ETN      | XLI
+# EXC      | XLU
+# FCX      | XLB
+# GE       | XLI
+# GEV      | XLI
+# GILD     | XLV
+# GOOG     | XLC, SPY (top 10)
+# GOOGL    | XLC, SPY (top 10), Mag7
+# GS       | XLF
+# HD       | XLY
+# HON      | XLI
+# ISRG     | XLV
+# JNJ      | XLV
+# JPM      | XLF
+# KMI      | XLE
+# KO       | XLP
+# LIN      | XLB
+# LLY      | XLV
+# LOW      | XLY
+# LRCX     | XLK
+# MA       | XLF
+# MAR      | XLY
+# MCD      | XLY
+# MDLZ     | XLP
+# META     | XLC, SPY (top 10), Mag7
+# MLM      | XLB
+# MNST     | XLP
+# MO       | XLP
+# MPC      | XLE
+# MRK      | XLV
+# MS       | XLF
+# MSFT     | XLK, SPY (top 10), Mag7
+# MU       | XLK
+# NEE      | XLU
+# NEM      | XLB
+# NFLX     | XLC
+# NUE      | XLB
+# NVDA     | XLK, SPY (top 10), Mag7
+# O        | XLRE
+# ORLY     | XLY
+# PEP      | XLP
+# PG       | XLP
+# PLD      | XLRE
+# PLTR     | XLK
+# PM       | XLP
+# PSA      | XLRE
+# PSX      | XLE
+# QQQ      | ETF
+# RTX      | XLI
+# SBUX     | XLY
+# SHW      | XLB
+# SLB      | XLE
+# SO       | XLU
+# SPG      | XLRE
+# SPY      | ETF
+# SRE      | XLU
+# T        | XLC
+# TJX      | XLY
+# TMO      | XLV
+# TMUS     | XLC
+# TSLA     | XLY, SPY (top 10), Mag7
+# UBER     | XLI
+# UNH      | XLV
+# UNP      | XLI
+# V        | XLF
+# VLO      | XLE
+# VMC      | XLB
+# VST      | XLU
+# VTR      | XLRE
+# VZ       | XLC
+# WBD      | XLC
+# WELL     | XLRE
+# WFC      | XLF
+# WMB      | XLE
+# WMT      | XLP
+# XEL      | XLU
+# XOM      | XLE
+#
+# Total unique tickers: 112
+AAPL
+ABBV
+ABT
+AEP
+AMAT
+AMD
+AMGN
+AMT
+AMZN
+APD
+AVGO
+AXP
+BA
+BAC
+BKNG
+BRK.B
+C
+CAT
+CBRE
+CEG
+CL
+CMCSA
+COP
+COST
+CSCO
+CTVA
+CVX
+D
+DE
+DLR
+DUK
+EA
+ECL
+EOG
+EQIX
+ETN
+EXC
+FCX
+GE
+GEV
+GILD
+GOOG
+GOOGL
+GS
+HD
+HON
+ISRG
+JNJ
+JPM
+KMI
+KO
+LIN
+LLY
+LOW
+LRCX
+MA
+MAR
+MCD
+MDLZ
+META
+MLM
+MNST
+MO
+MPC
+MRK
+MS
+MSFT
+MU
+NEE
+NEM
+NFLX
+NUE
+NVDA
+O
+ORLY
+PEP
+PG
+PLD
+PLTR
+PM
+PSA
+PSX
+QQQ
+RTX
+SBUX
+SHW
+SLB
+SO
+SPG
+SPY
+SRE
+T
+TJX
+TMO
+TMUS
+TSLA
+UBER
+UNH
+UNP
+V
+VLO
+VMC
+VST
+VTR
+VZ
+WBD
+WELL
+WFC
+WMB
+WMT
+XEL
+XOM
